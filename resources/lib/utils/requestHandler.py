@@ -266,7 +266,7 @@ class cRequestHandler:
         settings.setSetting('requestUADate', today)
         return ua
 
-    def __init__(self, sUrl, caching=True, ignoreErrors=False, method='GET', data=None, compression=True, jspost=False, ssl_verify=True, bypass_dns=False):
+    def __init__(self, sUrl, caching=True, ignoreErrors=False, method='GET', data=None, compression=True, jspost=False, ssl_verify=False, bypass_dns=False):
         self._sUrl = self.__cleanupUrl(sUrl)
         self._sRealUrl = ''
         self._USER_AGENT = self.sessionUA()

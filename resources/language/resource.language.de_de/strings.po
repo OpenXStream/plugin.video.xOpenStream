@@ -1,0 +1,304 @@
+# Kodi Media Center language file
+# Addon Name: xOpenStream
+# Addon id: plugin.video.xOpenStream
+# Addon Provider: xOpenStream
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Kodi Translation Team\n"
+"Language-Team: English (https://kodi.weblate.cloud/languages/en_gb/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+# Settings
+msgctxt "#31000"
+msgid "General"
+msgstr "General"
+
+msgctxt "#31110"
+msgid "Application"
+msgstr "Application"
+
+msgctxt "#31111"
+msgid "bypassDNSlock"
+msgstr "bypassDNSlock"
+
+msgctxt "#31112"
+msgid "memCache"
+msgstr "memCache"
+
+msgctxt "#31113"
+msgid "cacheTimeInMin"
+msgstr "cacheTimeInMin"
+
+msgctxt "#31114"
+msgid "requestTimeout"
+msgstr "requestTimeout"
+
+msgctxt "#31115"
+msgid "autoplayHoster"
+msgstr "autoplayHoster"
+
+msgctxt "#31116"
+msgid "Maximale Anzahl Hoster pro Titel"
+msgstr "Maximale Anzahl Hoster pro Titel"
+
+# Main Menu
+msgctxt "#30500"
+msgid "Neu"
+msgstr "Neu"
+
+msgctxt "#30501"
+msgid "Kino"
+msgstr "Kino"
+
+msgctxt "#30502"
+msgid "Filme"
+msgstr "Filme"
+
+msgctxt "#30503"
+msgid "Serien"
+msgstr "Serien"
+
+msgctxt "#30504"
+msgid "Jahr"
+msgstr "Jahr"
+
+msgctxt "#30505"
+msgid "Genre"
+msgstr "Genre"
+
+msgctxt "#30506"
+msgid "Land"
+msgstr "Land"
+
+msgctxt "#30520"
+msgid "Suche"
+msgstr "Suche"
+
+
+## 
+msgctxt "#30600"
+msgid "Next Page"
+msgstr "Next Page"
+
+msgctxt "#30601"
+msgid "Previous Page"
+msgstr "Previous Page"
+
+
+
+msgctxt "#30001"
+msgid "Neue Folgen"
+msgstr "Neue Folgen"
+
+msgctxt "#30002"
+msgid "Meist Gesehen"
+msgstr "Meist Gesehen"
+
+
+msgctxt "#30003"
+msgid "Progress"
+msgstr "Bearbeitung"
+
+msgctxt "#30101"
+msgid "Airdate: {0:s}[CR][CR]"
+msgstr "Ausgestrahlt: {0:s}[CR][CR]"
+
+
+# Complete hoster settings
+msgctxt "#31001"
+msgid "Hosters"
+msgstr "Indexseiten"
+
+msgctxt "#30050"
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgctxt "#30052"
+msgid "Global Search"
+msgstr "Globale Suche"
+
+msgctxt "#30277"
+msgid "Check Domain"
+msgstr "Domain prüfen"
+
+msgctxt "#30278"
+msgid "Domain"
+msgstr "Domain"
+
+msgctxt "#30279"
+msgid "Status"
+msgstr "Status"
+
+msgctxt "#30730"
+msgid "AniWorld"
+msgstr "AniWorld"
+
+msgctxt "#30731"
+msgid "Einschalten"
+msgstr "Einschalten"
+
+msgctxt "#30733"
+msgid "FilmPalast"
+msgstr "FilmPalast"
+
+msgctxt "#30734"
+msgid "FilmPro"
+msgstr "FilmPro"
+
+msgctxt "#30735"
+msgid "HD-Filme"
+msgstr "HD-Filme"
+
+msgctxt "#30736"
+msgid "KinoGer"
+msgstr "KinoGer"
+
+msgctxt "#30737"
+msgid "Moflix"
+msgstr "Moflix"
+
+msgctxt "#30738"
+msgid "Movie2K / Movie4K"
+msgstr "Movie2K / Movie4K"
+
+msgctxt "#30739"
+msgid "NetzKino"
+msgstr "NetzKino"
+
+msgctxt "#30740"
+msgid "SerienStream"
+msgstr "SerienStream"
+
+msgctxt "#30741"
+msgid "StreamCloud"
+msgstr "StreamCloud"
+
+msgctxt "#30742"
+msgid "TopStreamFilm"
+msgstr "TopStreamFilm"
+
+
+
+msgctxt "#31119"
+msgid "Zeitlimit für die Suche (Sekunden)"
+msgstr ""
+
+msgctxt "#31120"
+msgid "Globale Suche"
+msgstr ""
+
+msgctxt "#30543"
+msgid "Kollektionen"
+msgstr "Kollektionen"
+
+msgctxt "#31121"
+msgid "Filmo"
+msgstr ""
+
+msgctxt "#31122"
+msgid "Hauptmenü (alle Sites)"
+msgstr ""
+
+msgctxt "#31123"
+msgid "Neu (alle Sites)"
+msgstr ""
+
+msgctxt "#31124"
+msgid "Filme (alle Sites)"
+msgstr ""
+
+msgctxt "#31125"
+msgid "Serien (alle Sites)"
+msgstr ""
+
+msgctxt "#31126"
+msgid "Genre (alle Sites)"
+msgstr ""
+
+msgctxt "#31127"
+msgid "Titel mit Site anzeigen"
+msgstr ""
+
+msgctxt "#31128"
+msgid "Gesamt-Zeitlimit je Abruf (Sekunden)"
+msgstr ""
+
+msgctxt "#30259"
+msgid "Fehler beim Abrufen der URL:"
+msgstr ""
+
+msgctxt "#30260"
+msgid "Dein Internetanbieter blockiert den Zugriff auf diese Seite."
+msgstr ""
+
+msgctxt "#30261"
+msgid "Abhilfe: unter Einstellungen > Netzwerk „DNS-Sperre umgehen“ aktivieren oder im Router einen anderen DNS-Server eintragen (z. B. Google DNS)."
+msgstr ""
+
+msgctxt "#30265"
+msgid "xStream-Support-Info"
+msgstr ""
+
+msgctxt "#30266"
+msgid "Anbieter ist aktiv und wird im Menü angezeigt"
+msgstr ""
+
+msgctxt "#31129"
+msgid "Zuletzt gesehen"
+msgstr ""
+
+msgctxt "#31130"
+msgid "Gesehen-Status merken"
+msgstr ""
+
+msgctxt "#31131"
+msgid "Beim Abspielen nach Fortsetzen fragen"
+msgstr ""
+
+msgctxt "#31132"
+msgid "Zuletzt gesehen im Hauptmenü"
+msgstr ""
+
+msgctxt "#31133"
+msgid "Als gesehen markieren"
+msgstr ""
+
+msgctxt "#31134"
+msgid "Als ungesehen markieren"
+msgstr ""
+
+msgctxt "#31135"
+msgid "Aus Liste entfernen"
+msgstr ""
+
+msgctxt "#31136"
+msgid "Liste leeren"
+msgstr ""
+
+msgctxt "#31137"
+msgid "Fortsetzen ab %s"
+msgstr ""
+
+msgctxt "#31138"
+msgid "Von Anfang"
+msgstr ""
+
+msgctxt "#31139"
+msgid "Alle Einträge aus „Zuletzt gesehen“ löschen (auch Gesehen-Status)?"
+msgstr ""
+
+msgctxt "#31140"
+msgid "E-Mail (Konto)"
+msgstr ""
+
+msgctxt "#31141"
+msgid "Passwort (Konto)"
+msgstr ""

@@ -1,0 +1,17 @@
+# Local Python environments and editor state
+.venv/
+venv/
+env/
+.vscode/
+__pycache__/
+*.py[cod]
+
+# Build output and archives
+build/
+dist/
+*.zip
+*.egg-info/
+
+# OS files
+.DS_Store
+Thumbs.db

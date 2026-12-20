@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<settings version="2">
+	<section id="plugin.video.xOpenStream">
+		<category id="General" label="31000">
+			<group id="globalMenu" label="31122">
+				<setting id="globalMenuNew" type="boolean" label="31123" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="globalMenuMovie" type="boolean" label="31124" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="globalMenuSeries" type="boolean" label="31125" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="globalMenuGenre" type="boolean" label="31126" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="globalShowSite" type="boolean" label="31127" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+			</group>
+			<group id="watched" label="31129">
+				<setting id="watchedEnabled" type="boolean" label="31130" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="watchedResumeAsk" type="boolean" label="31131" help="">
+					<level>0</level>
+					<default>true</default>
+					<dependencies><dependency type="enable" setting="watchedEnabled">true</dependency></dependencies>
+					<control type="toggle"/>
+				</setting>
+				<setting id="recentMenu" type="boolean" label="31132" help="">
+					<level>0</level>
+					<default>true</default>
+					<dependencies><dependency type="enable" setting="watchedEnabled">true</dependency></dependencies>
+					<control type="toggle"/>
+				</setting>
+			</group>
+			<group id="application" label="31110">
+				<setting id="autoPlayHoster" type="boolean" label="31115" help="">
+					<level>0</level>
+					<default>true</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="maxHosters" type="integer" label="31116" help="">
+					<level>0</level>
+					<default>5</default>
+					<constraints>
+						<minimum>1</minimum>
+						<step>1</step>
+						<maximum>20</maximum>
+					</constraints>
+					<control type="slider" format="integer"><popup>false</popup></control>
+				</setting>
+				<setting id="searchTimeout" type="integer" label="31119" help="">
+					<level>0</level>
+					<default>15</default>
+					<constraints>
+						<minimum>5</minimum>
+						<step>1</step>
+						<maximum>60</maximum>
+					</constraints>
+					<control type="slider" format="integer"><popup>false</popup></control>
+				</setting>
+				<setting id="checkLastRun" type="string" label="30050"><visible>false</visible><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string"/></setting>
+				<setting id="globalSearchTerm" type="string" label="30050"><visible>false</visible><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string"/></setting>
+				<setting id="requestUA" type="string" label="30050"><visible>false</visible><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string"/></setting>
+				<setting id="requestUADate" type="string" label="30050"><visible>false</visible><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string"/></setting>
+				<setting id="bypassDNSlock" type="boolean" label="31111" help="">
+					<level>0</level>
+					<default>false</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="memCache" type="boolean" label="31112" help="">
+					<level>0</level>
+					<default>false</default>
+					<control type="toggle"/>
+				</setting>
+				<setting id="cacheTimeInMin" type="integer" label="31113" help="">
+					<level>0</level>
+					<default>1440</default>
+					<constraints>
+						<minimum>60</minimum>
+						<step>60</step>
+						<maximum>10000</maximum>
+					</constraints>
+					<control type="slider" format="integer"><popup>false</popup></control>
+				</setting>
+				<setting id="requestTimeout" type="integer" label="31114" help="">
+					<level>0</level>
+					<default>30</default>
+					<constraints>
+						<minimum>5</minimum>
+						<step>5</step>
+						<maximum>120</maximum>
+					</constraints>
+					<control type="slider" format="integer"><popup>false</popup></control>
+				</setting>
+				<setting id="requestTotalTimeout" type="integer" label="31128" help="">
+					<level>0</level>
+					<default>60</default>
+					<constraints>
+						<minimum>10</minimum>
+						<step>10</step>
+						<maximum>300</maximum>
+					</constraints>
+					<control type="slider" format="integer"><popup>false</popup></control>
+				</setting>
+				<setting id="searchYear" type="string">
+					<visible>false</visible>
+					<default></default>
+					<constraints><allowempty>true</allowempty></constraints>
+					<control type="edit" format="string"/>
+				</setting>
+				<setting id="searchTerm" type="string">
+					<visible>false</visible>
+					<default></default>
+					<constraints><allowempty>true</allowempty></constraints>
+					<control type="edit" format="string"/>
+				</setting>
+			</group>
+		</category>
+
+		<category id="hosters" label="31001">
+			<group id="aniworld" label="30730">
+				<setting id="plugin.aniworld.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.aniworld.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.aniworld.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.aniworld.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.aniworld.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>aniworld.to</default>
+					<constraints>
+						<options>
+							<option>aniworld.to</option>
+							<option>aniworld.cc</option>
+							<option>186.2.175.111</option>
+						</options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string">
+						<heading>30278</heading>
+					</control>
+				</setting>
+				<setting id="plugin.aniworld.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="einschalten" label="30731">
+				<setting id="plugin.einschalten.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.einschalten.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.einschalten.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.einschalten.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.einschalten.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>einschalten.in</default>
+					<constraints>
+						<options><option>einschalten.in</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.einschalten.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="filmpalast" label="30733">
+				<setting id="plugin.filmpalast.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.filmpalast.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.filmpalast.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.filmpalast.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.filmpalast.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>filmpalast.to</default>
+					<constraints>
+						<options><option>filmpalast.to</option><option>filmpalast.la</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.filmpalast.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="filmpro" label="30734">
+				<setting id="plugin.filmpro.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.filmpro.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.filmpro.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.filmpro.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.filmpro.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>filmpalast.mobi</default>
+					<constraints>
+						<options><option>filmpalast.mobi</option><option>filmpalast.one</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.filmpro.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="hdfilme" label="30735">
+				<setting id="plugin.hdfilme.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.hdfilme.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.hdfilme.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.hdfilme.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.hdfilme.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>hdfilme-tv.co</default>
+					<constraints>
+						<options><option>hdfilme-tv.co</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.hdfilme.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="kinoger" label="30736">
+				<setting id="plugin.kinoger.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.kinoger.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.kinoger.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.kinoger.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.kinoger.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>kinoger.com</default>
+					<constraints>
+						<options><option>kinoger.com</option><option>kinoger.to</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.kinoger.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="moflix" label="30737">
+				<setting id="plugin.moflix.active" type="boolean" label="30050" help="30266"><level>0</level><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.moflix.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.moflix.globalSearch" type="boolean" label="30052"><level>0</level><default>false</default><dependencies><dependency type="enable" operator="!is" setting="plugin.moflix.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.moflix.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>moflix-stream.xyz</default>
+					<constraints>
+						<options><option>moflix-stream.xyz</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.moflix.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="movie2k" label="30738">
+				<setting id="plugin.movie2k.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.movie2k.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.movie2k.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.movie2k.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.movie2k.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>movie4k.sx</default>
+					<constraints>
+						<options><option>movie4k.sx</option><option>movie4k.ag</option><option>movie4k.stream</option><option>movie2k.ag</option><option>movie2k.ch</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.movie2k.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="netzkino" label="30739">
+				<setting id="plugin.netzkino.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.netzkino.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.netzkino.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.netzkino.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.netzkino.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>netzkino.de</default>
+					<constraints>
+						<options><option>netzkino.de</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.netzkino.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="serienstream" label="30740">
+				<setting id="plugin.serienstream.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.serienstream.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.serienstream.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.serienstream.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.serienstream.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>186.2.175.5</default>
+					<constraints>
+						<options><option>186.2.175.5</option><option>serienstream.cx</option><option>serienstream.to</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.serienstream.email" type="string" label="31140"><level>0</level><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string"><heading>31140</heading></control></setting>
+				<setting id="plugin.serienstream.password" type="string" label="31141"><level>0</level><default></default><constraints><allowempty>true</allowempty></constraints><control type="edit" format="string"><heading>31141</heading><hidden>true</hidden></control></setting>
+				<setting id="plugin.serienstream.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="streamcloud" label="30741">
+				<setting id="plugin.streamcloud.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.streamcloud.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.streamcloud.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.streamcloud.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.streamcloud.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>streamcloud.date</default>
+					<constraints>
+						<options><option>streamcloud.date</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.streamcloud.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="topstreamfilm" label="30742">
+				<setting id="plugin.topstreamfilm.active" type="boolean" label="30050" help="30266"><level>0</level><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.topstreamfilm.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.topstreamfilm.globalSearch" type="boolean" label="30052"><level>0</level><default>false</default><dependencies><dependency type="enable" operator="!is" setting="plugin.topstreamfilm.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.topstreamfilm.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>topstreamfilm.live</default>
+					<constraints>
+						<options><option>topstreamfilm.live</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+				<setting id="plugin.topstreamfilm.status" type="string" label="30279"><visible>false</visible><default>true</default><control type="toggle"/></setting>
+			</group>
+			<group id="filmo" label="31121">
+				<setting id="plugin.filmo.active" type="boolean" label="30050" help="30266"><level>0</level><default>true</default><control type="toggle"/></setting>
+				<setting id="plugin.filmo.isBroken" type="boolean" label="30050"><visible>false</visible><default>false</default><control type="toggle"/></setting>
+				<setting id="plugin.filmo.globalSearch" type="boolean" label="30052"><level>0</level><default>true</default><dependencies><dependency type="enable" operator="!is" setting="plugin.filmo.active">false</dependency></dependencies><control type="toggle"/></setting>
+				<setting id="plugin.filmo.domain" type="string" label="30278" help="">
+					<level>0</level>
+					<default>filmo.to</default>
+					<constraints>
+						<options><option>filmo.to</option><option>45.10.243.23</option></options>
+						<allowempty>false</allowempty>
+					</constraints>
+					<control type="list" format="string"><heading>30278</heading></control>
+				</setting>
+			</group>
+		</category>
+	</section>
+</settings>

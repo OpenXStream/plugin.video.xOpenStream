@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.xOpenStream"
+    name="xOpenStream"
+    version="1.0.0"
+    provider-name="xOpenStream">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="script.module.requests" />
+        <import addon="script.module.certifi" />
+        <import addon="script.module.resolveurl" />
+        <import addon="script.module.beautifulsoup4" />
+    </requires>
+    <extension
+        point="xbmc.python.pluginsource"
+        library="addon.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="de_DE">Video-Streaming mit xOpenStream</summary>
+        <description lang="de_DE">Durchsuche unterstützte Videoquellen und spiele verfügbare Streams ab.</description>
+        <summary lang="en_GB">Video streaming with xOpenStream</summary>
+        <description lang="en_GB">Browse supported video sources and play available streams.</description>
+        <news>
+v1.0.0
+    - Initial nightly release.
+		</news>
+        <platform>all</platform>
+        <language>de en</language>
+        <license>MIT</license>
+        <source>https://github.com/OpenXStream/plugin.video.xOpenStream</source>
+        <assets>
+            <icon>resources/icon.png</icon>
+            <fanart>resources/fanart.jpg</fanart>
+        </assets>
+    </extension>
+</addon>

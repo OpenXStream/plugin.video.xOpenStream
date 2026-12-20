@@ -1,11 +1,4 @@
-# xOpenStream
+# OpenXStream addon
 
-Kodi video add-on for browsing supported video sources and playing available streams.
-
-## Installation
-
-Install **xOpenStream** from the OpenXStream repository in Kodi. The add-on manifest declares its required Kodi Python API and add-on dependencies.
-
-## Development
-
-The source targets Kodi's Python 3 add-on API. Run Kodi to verify installation, browsing, and playback; static Python compilation alone does not validate Kodi APIs or site availability.
+This addon is based on the work of xstream team. It is a rewrites of the code to overcome some weekeness and make it fit my needs.
+You may install via the repo.

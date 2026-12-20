@@ -1,21 +1,16 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="plugin.video.xOpenStream"
-    name="xOpenStream"
-    version="1.0.0"
-    provider-name="xOpenStream">
+<?xml version='1.0' encoding='utf-8'?>
+<addon id="plugin.video.xOpenStream" name="xOpenStream" version="2026.12.20" provider-name="xOpenStream">
     <requires>
-        <import addon="xbmc.python" version="3.0.0"/>
+        <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests" />
         <import addon="script.module.certifi" />
         <import addon="script.module.resolveurl" />
         <import addon="script.module.beautifulsoup4" />
     </requires>
-    <extension
-        point="xbmc.python.pluginsource"
-        library="addon.py">
+    <extension point="xbmc.python.pluginsource" library="addon.py">
         <provides>video</provides>
     </extension>
-    <extension point="xbmc.service" library="service.py" start="login"/>
+    <extension point="xbmc.service" library="service.py" start="login" />
     <extension point="xbmc.addon.metadata">
         <summary lang="de_DE">xOpenStream</summary>
         <description lang="de_DE">xOpenStream</description>
